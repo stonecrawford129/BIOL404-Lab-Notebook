@@ -74,6 +74,7 @@ and setup your lab notebook webpage!
 3. Using your terminal (or git-bash), move into this folder on your computer.
 
 4. Render them quickly using R-Studio (or the terminal)
+To do this, open the Rproject file in Rstudio and click render.
 
 5. Check if you have **local** updates that are not found in the **remote** repository
    ```bash
@@ -85,17 +86,17 @@ and setup your lab notebook webpage!
 
 7. Adding your changes to "stage" them to upload
    ```bash
-   CODE GOES HERE
+   git add
    ```
 
 8. Committing those changes before pushing them!
    ```bash
-   CODE GOES HERE
+   git commit
    ```
 
 9. Pushing those changes
    ```bash
-   CODE GOES HERE
+   git push
    ```
 
    Please do **not** store your git-token here! This will be publicly available.
