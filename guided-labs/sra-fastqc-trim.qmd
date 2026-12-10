@@ -1,6 +1,6 @@
 ---
 title: "Working with SRA Data"
-author: "YOUR-NAME"
+author: "Stone Crawford"
 date: 2026-09-09
 projects: "guided-learning"
 keywords:
