@@ -77,8 +77,6 @@ manipulation to prepare everything.
 **in your lab folder**
 
 5. Move into the `transcript_quantification` folder
-   ```bash
-   YOUR CODE HERE
    ```
 
 6. Use `pwd` to view the `PATH` to this folder. Make sure to copy this path!
@@ -329,56 +327,57 @@ Below, the steps are numbered with emtpy code blocks below them. Copy-paste your
 
 1. Log onto the HPC
    ```bash
-   YOUR CODE HERE
+   ssh sccrawford01@bora.sciclone.wm.edu
    ```
 
 2. Move into your `transcript_quantification` folder on the HPC
    ```bash
-   YOUR CODE HERE
+  use cd to navigate folders here
    ```
 
 3. In a new terminal, copy files for today's lab to the `transcript_quantification`
 folder on the HPC
    ```bash
-   YOUR CODE HERE
+   scp [DRAG-FILE-TO-TERMINAL] wm-username@bora.sciclone.wm.edu:[PASTE-THE-PWD-PATH] .
+   Don't forget the period (It means "put the files right here")
    ```
 
 4. Prepare the `Salmon` index files! -- ONLY NEEDS TO BE DONE ONE TIME!
    a. Merge the transcriptome and genome files into one file
       ```bash
-      YOUR CODE HERE
+       cat Drosophila.Transcriptome.fasta Drosophila.Genome.fasta > Drosophila.Txm_Gnm.fasta
       ```
 
    b. Edit your `salmon_run.sh` file to run just the index-creation step
       ```bash
-      YOUR CODE HERE
+      nano path_to_Slurm_Scripts/salmon_run.sh
       ```
 
    c. Submit the `salmon_run.sh` script
       ```bash
-      YOUR CODE HERE
+      sbatch that same path, then check squeue -m and when in doubt, cat the slurm script
       ```
 5. Use `Salmon` to quantify transcript-level abundances
    a. Edit your `salmon_run.sh` file to run just the quantification steps with the
    appropriate pair of reads
       ```bash
-      YOUR CODE HERE
+      nano...
       ```
 
    b. Submit the `salmon_run.sh` script
       ```bash
-      YOUR CODE HERE
+      sbatch...
       ```
    c. Repeat!
 
 6. In your local terminal, move into the `quant_data` folder inside the
 `Guided_DGE_Analysis` folder that you already created
    ```bash
-   YOUR CODE HERE
+   cd Onedrive/Desktop/BIOL404Stuff/Guided_DGE_Analysis
    ```
 
 7. Download all the outputs from the `Salmon_Quant` folder on the HPC to the
 `quant_data` on your computer
    ```bash
-   YOUR CODE HERE
+   scp ...
    ```

@@ -403,39 +403,28 @@ Below, the steps are numbered with emtpy code blocks below them. Copy-paste your
 4. Edit your `sra_download.sh` script to add, change, remove SRA accession numbers
 to download
    ```bash
-   CODE GOES HERE
+   nano (path to Slurm_Scripts)/sra_download.sh
+   
+   Note: you can always check on a slurm script by using: cat slurm.out-...
    ```
 
 5. Run your `sra_download.sh` script
    ```bash
-   CODE GOES HERE
+   sbatch .../sra_download.sh
    ```
 
 6. Edit your `sra_fastq_dump.sh` script to change the SRA accession numbers to unpack
 and the output folder to store them.
    ```bash
-   CODE GOES HERE
+   Same thing, use nano to edit and then sbatch to submit. Remember to check squeue -m
    ```
 
-7. Run your `sra_fastq_dump.sh` script
-   ```bash
-   CODE GOES HERE
-   ```
-
-8. Edit your `fastq_trim.sh` script to change the compressed fastq files to trim
-and the output names to save them.
-   ```bash
-   CODE GOES HERE
-   ```
-
-9. Run your `fastq_trim.sh` script
-   ```bash
-   CODE GOES HERE
    ```
 
 10. Remember your cleaning commands!
     ```bash
-    CODE GOES HERE
+    rm file
+    rm -rf folder
     ```
 
 Make a small reference guide of steps for yourself down here!
